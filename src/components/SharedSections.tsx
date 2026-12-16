@@ -2,7 +2,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowRight } from 'lucide-react';
 import { credentials } from '@/config/site';
 
-/** Architectural trust strip with bold type and vertical dividers. */
+/** Pill-shaped credential cards shared across the site. */
 export function CredentialsStrip({ dark = false }: { dark?: boolean }) {
   return (
     <section
@@ -10,11 +10,11 @@ export function CredentialsStrip({ dark = false }: { dark?: boolean }) {
       className={`border-b ${dark ? 'bg-brand-black text-white border-white/15' : 'bg-brand-off border-brand-border'}`}
     >
       <div className="container-site px-site">
-        <ul className="grid grid-cols-1 sm:grid-cols-3 sm:divide-x sm:divide-brand-border">
+        <ul className="grid grid-cols-1 gap-4 py-6 sm:grid-cols-3">
           {credentials.map((cred) => (
             <li
               key={cred.label}
-              className={`py-6 sm:px-8 first:sm:pl-0 last:sm:pr-0 ${dark ? 'sm:divide-white/15' : ''}`}
+              className={`flex flex-col justify-center rounded-full border px-7 py-5 text-center ${dark ? 'border-brand-orange/60 bg-white/5' : 'border-brand-orange/40 bg-white'}`}
             >
               <p
                 className={`text-[12px] font-bold uppercase tracking-[0.14em] ${dark ? 'text-white/60' : 'text-brand-grey'}`}

@@ -416,7 +416,7 @@ function Home() {
               ].map(([label, value], i) => (
                 <div
                   key={label}
-                  className="border-t-2 border-brand-orange pt-5 reveal"
+                  className="rounded-full border border-brand-orange/40 bg-white px-7 py-6 text-center reveal"
                   style={{ '--reveal-delay': `${i * 90}ms` } as React.CSSProperties}
                 >
                 <dt className="text-[13px] font-bold uppercase tracking-[0.14em] text-brand-grey">
