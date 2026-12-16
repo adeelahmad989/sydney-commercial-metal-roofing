@@ -8,6 +8,7 @@ import { site } from '@/config/site';
 import { useReveal } from '@/hooks/useReveal';
 import heroImage from '@/assets/sydney-metal-roof-hero.jpg.asset.json';
 import sharingImage from '@/assets/sydney-roof-sharing.jpg.asset.json';
+import occupiedBuildingImage from '@/assets/occupied-commercial-building.jpg.asset.json';
 
 const audiences = [
   {
@@ -231,12 +232,10 @@ function Home() {
           <div className="grid lg:grid-cols-2 lg:gap-16 lg:items-center py-12 sm:py-16 md:py-20 lg:py-28">
             <figure className="relative aspect-[4/3] overflow-hidden -mx-5 sm:-mx-8 md:-mx-10 lg:mx-0">
               <img
-                src={img.workersSilhouette(1400)}
-                srcSet={srcSet(img.workersSilhouette)}
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                alt="Roofing crew laying new metal sheets on a commercial roof, illustrative image"
-                width={1400}
-                height={933}
+                src={occupiedBuildingImage.url}
+                alt="Sydney retail and office building with a metal roof and a separate staged work area, illustrative image"
+                width={1448}
+                height={1086}
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover"
               />
