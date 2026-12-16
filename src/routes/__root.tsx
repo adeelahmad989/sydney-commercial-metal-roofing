@@ -14,6 +14,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { NotFound } from "@/components/NotFound";
+import { StickyCta } from "@/components/StickyCta";
 
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
@@ -115,6 +116,7 @@ function RootComponent() {
           <Outlet />
         </main>
         <Footer />
+        <StickyCta />
       </div>
     </QueryClientProvider>
   );

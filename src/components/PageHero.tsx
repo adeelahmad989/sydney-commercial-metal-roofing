@@ -30,11 +30,10 @@ export function PageHero({
   imageSide = 'right',
   children,
 }: PageHeroProps) {
-  const revealRef = useReveal();
+  useReveal();
   const imageEl = (
     <figure
       className="relative min-h-[280px] overflow-hidden bg-brand-off lg:min-h-[480px] reveal-img"
-      ref={revealRef}
     >
       <img
         src={image(1400)}

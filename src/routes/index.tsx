@@ -147,7 +147,8 @@ function Home() {
               Commercial Metal Roofing Across Sydney
             </h1>
             <p
-              className="mt-6 body-fluid text-white/85 max-w-lg animate-fade-up"
+              data-testid="hero-intro"
+              className="glass mt-6 max-w-xl rounded-[2px] px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
               style={{ '--reveal-delay': '180ms' } as React.CSSProperties}
             >
               Metal re-roofs for strata, retail, office and school buildings, scoped in writing
@@ -169,6 +170,9 @@ function Home() {
                   Call {site.phone}
                 </a>
               )}
+              <Link to="/commercial-roof-cost" className="btn-outline-white w-full sm:w-auto">
+                See Cost Guide
+              </Link>
             </div>
           </div>
         </div>
