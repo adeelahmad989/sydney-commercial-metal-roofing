@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, House } from 'lucide-react';
 import { seoHead, roofContractorSchema } from '@/lib/seo';
 import { FaqAccordion } from '@/components/FaqAccordion';
 import { srcSet, img } from '@/config/images';
@@ -147,11 +147,14 @@ function Home() {
             </h1>
             <p
               data-testid="hero-intro"
-              className="glass-glow mt-6 max-w-xl rounded-2xl px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
+              className="glass-glow mt-6 flex max-w-xl items-start gap-3 rounded-[8px] px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
               style={{ '--reveal-delay': '180ms' } as React.CSSProperties}
             >
-              Metal re-roofs for strata, retail, office and school buildings, scoped in writing
-              and staged around the people inside.
+              <House size={22} aria-hidden="true" className="mt-1 shrink-0 text-brand-orange" />
+              <span>
+                Metal re-roofs for strata, retail, office and school buildings, scoped in writing
+                and staged around the people inside.
+              </span>
             </p>
             <div
               className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center animate-fade-up"
