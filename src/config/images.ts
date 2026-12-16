@@ -12,7 +12,6 @@ const pexelsSlug = (slug: string, w: number) =>
   `https://images.pexels.com/photos/48882/${slug}?auto=compress&cs=tinysrgb&w=${w}`;
 
 export const img = {
-  heroHome: (w: number) => pexels(27793722, w),
   warehouseAerial: (w: number) => pexels(17113695, w),
   strataFacade: (w: number) => pexels(39996188, w),
   strataCurved: (w: number) => pexels(39290048, w),

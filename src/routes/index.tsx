@@ -6,6 +6,7 @@ import { srcSet, img } from '@/config/images';
 import { CredentialsStrip, CtaSection } from '@/components/SharedSections';
 import { site } from '@/config/site';
 import { useReveal } from '@/hooks/useReveal';
+import heroImage from '@/assets/sydney-metal-roof-hero.jpg.asset.json';
 
 const audiences = [
   {
@@ -122,12 +123,10 @@ function Home() {
       {/* Hero: full-bleed background image, editorial type overlay */}
       <section className="relative isolate flex min-h-[78svh] items-end overflow-hidden bg-brand-black">
         <img
-          src={img.heroHome(2000)}
-          srcSet={srcSet(img.heroHome)}
-          sizes="100vw"
-          alt="Aerial view of a large commercial building with metal roofing, development placeholder photography"
-          width={2000}
-          height={1125}
+          src={heroImage.url}
+          alt="Standing-seam metal roof on a multi-storey building overlooking the Sydney skyline at sunset, illustrative image"
+          width={1792}
+          height={1008}
           fetchPriority="high"
           className="absolute inset-0 -z-10 h-full w-full object-cover animate-hero-zoom"
         />
@@ -507,7 +506,6 @@ export const Route = createFileRoute('/')({
       title: "Commercial Metal Roofing Sydney | Re-Roofs & New Roofs",
       description: "Metal re-roofs for strata, retail, office and school buildings across Sydney. Written scopes, staged installation and licensed NSW contractors. Book a roof walk.",
       path: "/",
-      image: img.heroHome(2000),
       jsonLd: [
           roofContractorSchema(),
           {
