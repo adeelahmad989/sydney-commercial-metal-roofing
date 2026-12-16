@@ -2,7 +2,7 @@ import { Link } from '@tanstack/react-router';
 import { ArrowRight } from 'lucide-react';
 import { credentials } from '@/config/site';
 
-/** Pill-shaped credential cards shared across the site. */
+/** Compact credential label pills shared across the site. */
 export function CredentialsStrip({ dark = false }: { dark?: boolean }) {
   return (
     <section
@@ -14,10 +14,10 @@ export function CredentialsStrip({ dark = false }: { dark?: boolean }) {
           {credentials.map((cred) => (
             <li
               key={cred.label}
-              className={`flex flex-col justify-center rounded-full border px-7 py-5 text-center ${dark ? 'border-brand-orange/60 bg-white/5' : 'border-brand-orange/40 bg-white'}`}
+              className="flex flex-col items-center justify-start text-center"
             >
               <p
-                className={`text-[12px] font-bold uppercase tracking-[0.14em] ${dark ? 'text-white/60' : 'text-brand-grey'}`}
+                className={`inline-flex rounded-full border px-3 py-1 text-[11px] font-bold uppercase tracking-[0.1em] ${dark ? 'border-brand-orange/60 bg-white/5 text-white/80' : 'border-brand-orange/40 bg-white text-brand-grey'}`}
               >
                 {cred.label}
               </p>

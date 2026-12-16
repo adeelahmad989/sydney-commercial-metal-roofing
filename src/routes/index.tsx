@@ -416,10 +416,10 @@ function Home() {
               ].map(([label, value], i) => (
                 <div
                   key={label}
-                  className="rounded-full border border-brand-orange/40 bg-white px-7 py-6 text-center reveal"
+                  className="text-center reveal"
                   style={{ '--reveal-delay': `${i * 90}ms` } as React.CSSProperties}
                 >
-                <dt className="text-[13px] font-bold uppercase tracking-[0.14em] text-brand-grey">
+                <dt className="inline-flex rounded-full border border-brand-orange/40 bg-white px-3 py-1 text-[11px] font-bold uppercase tracking-[0.1em] text-brand-grey">
                   {label}
                 </dt>
                 <dd className="mt-3 text-[20px] font-bold leading-snug">{value}</dd>
