@@ -10,33 +10,325 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as CommercialRoofCostRouteImport } from './routes/commercial-roof-cost'
+import { Route as CommercialRoofInspectionRouteImport } from './routes/commercial-roof-inspection'
+import { Route as CommercialRoofRepairsRouteImport } from './routes/commercial-roof-repairs'
+import { Route as CommercialRoofReplacementRouteImport } from './routes/commercial-roof-replacement'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as HowAJobRunsRouteImport } from './routes/how-a-job-runs'
+import { Route as MetalRoofProfilesRouteImport } from './routes/metal-roof-profiles'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as RetailOfficeRoofingRouteImport } from './routes/retail-office-roofing'
+import { Route as RoofWalkRouteImport } from './routes/roof-walk'
+import { Route as SchoolsCommunityRoofingRouteImport } from './routes/schools-community-roofing'
+import { Route as StrataRoofPlannerRouteImport } from './routes/strata-roof-planner'
+import { Route as StrataRoofingRouteImport } from './routes/strata-roofing'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as ThankYouRouteImport } from './routes/thank-you'
+import { Route as AreasIndexRouteImport } from './routes/areas.index'
+import { Route as AreasEasternSuburbsRouteImport } from './routes/areas.eastern-suburbs'
+import { Route as AreasInnerSydneyRouteImport } from './routes/areas.inner-sydney'
+import { Route as AreasNorthShoreRouteImport } from './routes/areas.north-shore'
+import { Route as AreasParramattaHillsRouteImport } from './routes/areas.parramatta-hills'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommercialRoofCostRoute = CommercialRoofCostRouteImport.update({
+  id: '/commercial-roof-cost',
+  path: '/commercial-roof-cost',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommercialRoofInspectionRoute =
+  CommercialRoofInspectionRouteImport.update({
+    id: '/commercial-roof-inspection',
+    path: '/commercial-roof-inspection',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CommercialRoofRepairsRoute = CommercialRoofRepairsRouteImport.update({
+  id: '/commercial-roof-repairs',
+  path: '/commercial-roof-repairs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommercialRoofReplacementRoute =
+  CommercialRoofReplacementRouteImport.update({
+    id: '/commercial-roof-replacement',
+    path: '/commercial-roof-replacement',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowAJobRunsRoute = HowAJobRunsRouteImport.update({
+  id: '/how-a-job-runs',
+  path: '/how-a-job-runs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MetalRoofProfilesRoute = MetalRoofProfilesRouteImport.update({
+  id: '/metal-roof-profiles',
+  path: '/metal-roof-profiles',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsRoute = ProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RetailOfficeRoofingRoute = RetailOfficeRoofingRouteImport.update({
+  id: '/retail-office-roofing',
+  path: '/retail-office-roofing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RoofWalkRoute = RoofWalkRouteImport.update({
+  id: '/roof-walk',
+  path: '/roof-walk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SchoolsCommunityRoofingRoute = SchoolsCommunityRoofingRouteImport.update({
+  id: '/schools-community-roofing',
+  path: '/schools-community-roofing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StrataRoofPlannerRoute = StrataRoofPlannerRouteImport.update({
+  id: '/strata-roof-planner',
+  path: '/strata-roof-planner',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StrataRoofingRoute = StrataRoofingRouteImport.update({
+  id: '/strata-roofing',
+  path: '/strata-roofing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThankYouRoute = ThankYouRouteImport.update({
+  id: '/thank-you',
+  path: '/thank-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AreasIndexRoute = AreasIndexRouteImport.update({
+  id: '/areas/',
+  path: '/areas/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AreasEasternSuburbsRoute = AreasEasternSuburbsRouteImport.update({
+  id: '/areas/eastern-suburbs',
+  path: '/areas/eastern-suburbs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AreasInnerSydneyRoute = AreasInnerSydneyRouteImport.update({
+  id: '/areas/inner-sydney',
+  path: '/areas/inner-sydney',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AreasNorthShoreRoute = AreasNorthShoreRouteImport.update({
+  id: '/areas/north-shore',
+  path: '/areas/north-shore',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AreasParramattaHillsRoute = AreasParramattaHillsRouteImport.update({
+  id: '/areas/parramatta-hills',
+  path: '/areas/parramatta-hills',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/commercial-roof-cost': typeof CommercialRoofCostRoute
+  '/commercial-roof-inspection': typeof CommercialRoofInspectionRoute
+  '/commercial-roof-repairs': typeof CommercialRoofRepairsRoute
+  '/commercial-roof-replacement': typeof CommercialRoofReplacementRoute
+  '/faq': typeof FaqRoute
+  '/how-a-job-runs': typeof HowAJobRunsRoute
+  '/metal-roof-profiles': typeof MetalRoofProfilesRoute
+  '/privacy': typeof PrivacyRoute
+  '/projects': typeof ProjectsRoute
+  '/retail-office-roofing': typeof RetailOfficeRoofingRoute
+  '/roof-walk': typeof RoofWalkRoute
+  '/schools-community-roofing': typeof SchoolsCommunityRoofingRoute
+  '/strata-roof-planner': typeof StrataRoofPlannerRoute
+  '/strata-roofing': typeof StrataRoofingRoute
+  '/terms': typeof TermsRoute
+  '/thank-you': typeof ThankYouRoute
+  '/areas/eastern-suburbs': typeof AreasEasternSuburbsRoute
+  '/areas/inner-sydney': typeof AreasInnerSydneyRoute
+  '/areas/north-shore': typeof AreasNorthShoreRoute
+  '/areas/parramatta-hills': typeof AreasParramattaHillsRoute
+  '/areas/': typeof AreasIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/commercial-roof-cost': typeof CommercialRoofCostRoute
+  '/commercial-roof-inspection': typeof CommercialRoofInspectionRoute
+  '/commercial-roof-repairs': typeof CommercialRoofRepairsRoute
+  '/commercial-roof-replacement': typeof CommercialRoofReplacementRoute
+  '/faq': typeof FaqRoute
+  '/how-a-job-runs': typeof HowAJobRunsRoute
+  '/metal-roof-profiles': typeof MetalRoofProfilesRoute
+  '/privacy': typeof PrivacyRoute
+  '/projects': typeof ProjectsRoute
+  '/retail-office-roofing': typeof RetailOfficeRoofingRoute
+  '/roof-walk': typeof RoofWalkRoute
+  '/schools-community-roofing': typeof SchoolsCommunityRoofingRoute
+  '/strata-roof-planner': typeof StrataRoofPlannerRoute
+  '/strata-roofing': typeof StrataRoofingRoute
+  '/terms': typeof TermsRoute
+  '/thank-you': typeof ThankYouRoute
+  '/areas/eastern-suburbs': typeof AreasEasternSuburbsRoute
+  '/areas/inner-sydney': typeof AreasInnerSydneyRoute
+  '/areas/north-shore': typeof AreasNorthShoreRoute
+  '/areas/parramatta-hills': typeof AreasParramattaHillsRoute
+  '/areas': typeof AreasIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/commercial-roof-cost': typeof CommercialRoofCostRoute
+  '/commercial-roof-inspection': typeof CommercialRoofInspectionRoute
+  '/commercial-roof-repairs': typeof CommercialRoofRepairsRoute
+  '/commercial-roof-replacement': typeof CommercialRoofReplacementRoute
+  '/faq': typeof FaqRoute
+  '/how-a-job-runs': typeof HowAJobRunsRoute
+  '/metal-roof-profiles': typeof MetalRoofProfilesRoute
+  '/privacy': typeof PrivacyRoute
+  '/projects': typeof ProjectsRoute
+  '/retail-office-roofing': typeof RetailOfficeRoofingRoute
+  '/roof-walk': typeof RoofWalkRoute
+  '/schools-community-roofing': typeof SchoolsCommunityRoofingRoute
+  '/strata-roof-planner': typeof StrataRoofPlannerRoute
+  '/strata-roofing': typeof StrataRoofingRoute
+  '/terms': typeof TermsRoute
+  '/thank-you': typeof ThankYouRoute
+  '/areas/eastern-suburbs': typeof AreasEasternSuburbsRoute
+  '/areas/inner-sydney': typeof AreasInnerSydneyRoute
+  '/areas/north-shore': typeof AreasNorthShoreRoute
+  '/areas/parramatta-hills': typeof AreasParramattaHillsRoute
+  '/areas/': typeof AreasIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/commercial-roof-cost'
+    | '/commercial-roof-inspection'
+    | '/commercial-roof-repairs'
+    | '/commercial-roof-replacement'
+    | '/faq'
+    | '/how-a-job-runs'
+    | '/metal-roof-profiles'
+    | '/privacy'
+    | '/projects'
+    | '/retail-office-roofing'
+    | '/roof-walk'
+    | '/schools-community-roofing'
+    | '/strata-roof-planner'
+    | '/strata-roofing'
+    | '/terms'
+    | '/thank-you'
+    | '/areas/eastern-suburbs'
+    | '/areas/inner-sydney'
+    | '/areas/north-shore'
+    | '/areas/parramatta-hills'
+    | '/areas/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/commercial-roof-cost'
+    | '/commercial-roof-inspection'
+    | '/commercial-roof-repairs'
+    | '/commercial-roof-replacement'
+    | '/faq'
+    | '/how-a-job-runs'
+    | '/metal-roof-profiles'
+    | '/privacy'
+    | '/projects'
+    | '/retail-office-roofing'
+    | '/roof-walk'
+    | '/schools-community-roofing'
+    | '/strata-roof-planner'
+    | '/strata-roofing'
+    | '/terms'
+    | '/thank-you'
+    | '/areas/eastern-suburbs'
+    | '/areas/inner-sydney'
+    | '/areas/north-shore'
+    | '/areas/parramatta-hills'
+    | '/areas'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/commercial-roof-cost'
+    | '/commercial-roof-inspection'
+    | '/commercial-roof-repairs'
+    | '/commercial-roof-replacement'
+    | '/faq'
+    | '/how-a-job-runs'
+    | '/metal-roof-profiles'
+    | '/privacy'
+    | '/projects'
+    | '/retail-office-roofing'
+    | '/roof-walk'
+    | '/schools-community-roofing'
+    | '/strata-roof-planner'
+    | '/strata-roofing'
+    | '/terms'
+    | '/thank-you'
+    | '/areas/eastern-suburbs'
+    | '/areas/inner-sydney'
+    | '/areas/north-shore'
+    | '/areas/parramatta-hills'
+    | '/areas/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  CommercialRoofCostRoute: typeof CommercialRoofCostRoute
+  CommercialRoofInspectionRoute: typeof CommercialRoofInspectionRoute
+  CommercialRoofRepairsRoute: typeof CommercialRoofRepairsRoute
+  CommercialRoofReplacementRoute: typeof CommercialRoofReplacementRoute
+  FaqRoute: typeof FaqRoute
+  HowAJobRunsRoute: typeof HowAJobRunsRoute
+  MetalRoofProfilesRoute: typeof MetalRoofProfilesRoute
+  PrivacyRoute: typeof PrivacyRoute
+  ProjectsRoute: typeof ProjectsRoute
+  RetailOfficeRoofingRoute: typeof RetailOfficeRoofingRoute
+  RoofWalkRoute: typeof RoofWalkRoute
+  SchoolsCommunityRoofingRoute: typeof SchoolsCommunityRoofingRoute
+  StrataRoofPlannerRoute: typeof StrataRoofPlannerRoute
+  StrataRoofingRoute: typeof StrataRoofingRoute
+  TermsRoute: typeof TermsRoute
+  ThankYouRoute: typeof ThankYouRoute
+  AreasEasternSuburbsRoute: typeof AreasEasternSuburbsRoute
+  AreasInnerSydneyRoute: typeof AreasInnerSydneyRoute
+  AreasNorthShoreRoute: typeof AreasNorthShoreRoute
+  AreasParramattaHillsRoute: typeof AreasParramattaHillsRoute
+  AreasIndexRoute: typeof AreasIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +340,187 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-roof-cost': {
+      id: '/commercial-roof-cost'
+      path: '/commercial-roof-cost'
+      fullPath: '/commercial-roof-cost'
+      preLoaderRoute: typeof CommercialRoofCostRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-roof-inspection': {
+      id: '/commercial-roof-inspection'
+      path: '/commercial-roof-inspection'
+      fullPath: '/commercial-roof-inspection'
+      preLoaderRoute: typeof CommercialRoofInspectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-roof-repairs': {
+      id: '/commercial-roof-repairs'
+      path: '/commercial-roof-repairs'
+      fullPath: '/commercial-roof-repairs'
+      preLoaderRoute: typeof CommercialRoofRepairsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-roof-replacement': {
+      id: '/commercial-roof-replacement'
+      path: '/commercial-roof-replacement'
+      fullPath: '/commercial-roof-replacement'
+      preLoaderRoute: typeof CommercialRoofReplacementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-a-job-runs': {
+      id: '/how-a-job-runs'
+      path: '/how-a-job-runs'
+      fullPath: '/how-a-job-runs'
+      preLoaderRoute: typeof HowAJobRunsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/metal-roof-profiles': {
+      id: '/metal-roof-profiles'
+      path: '/metal-roof-profiles'
+      fullPath: '/metal-roof-profiles'
+      preLoaderRoute: typeof MetalRoofProfilesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects': {
+      id: '/projects'
+      path: '/projects'
+      fullPath: '/projects'
+      preLoaderRoute: typeof ProjectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/retail-office-roofing': {
+      id: '/retail-office-roofing'
+      path: '/retail-office-roofing'
+      fullPath: '/retail-office-roofing'
+      preLoaderRoute: typeof RetailOfficeRoofingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/roof-walk': {
+      id: '/roof-walk'
+      path: '/roof-walk'
+      fullPath: '/roof-walk'
+      preLoaderRoute: typeof RoofWalkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/schools-community-roofing': {
+      id: '/schools-community-roofing'
+      path: '/schools-community-roofing'
+      fullPath: '/schools-community-roofing'
+      preLoaderRoute: typeof SchoolsCommunityRoofingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/strata-roof-planner': {
+      id: '/strata-roof-planner'
+      path: '/strata-roof-planner'
+      fullPath: '/strata-roof-planner'
+      preLoaderRoute: typeof StrataRoofPlannerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/strata-roofing': {
+      id: '/strata-roofing'
+      path: '/strata-roofing'
+      fullPath: '/strata-roofing'
+      preLoaderRoute: typeof StrataRoofingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/thank-you': {
+      id: '/thank-you'
+      path: '/thank-you'
+      fullPath: '/thank-you'
+      preLoaderRoute: typeof ThankYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/areas/': {
+      id: '/areas/'
+      path: '/areas'
+      fullPath: '/areas/'
+      preLoaderRoute: typeof AreasIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/areas/eastern-suburbs': {
+      id: '/areas/eastern-suburbs'
+      path: '/areas/eastern-suburbs'
+      fullPath: '/areas/eastern-suburbs'
+      preLoaderRoute: typeof AreasEasternSuburbsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/areas/inner-sydney': {
+      id: '/areas/inner-sydney'
+      path: '/areas/inner-sydney'
+      fullPath: '/areas/inner-sydney'
+      preLoaderRoute: typeof AreasInnerSydneyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/areas/north-shore': {
+      id: '/areas/north-shore'
+      path: '/areas/north-shore'
+      fullPath: '/areas/north-shore'
+      preLoaderRoute: typeof AreasNorthShoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/areas/parramatta-hills': {
+      id: '/areas/parramatta-hills'
+      path: '/areas/parramatta-hills'
+      fullPath: '/areas/parramatta-hills'
+      preLoaderRoute: typeof AreasParramattaHillsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  CommercialRoofCostRoute: CommercialRoofCostRoute,
+  CommercialRoofInspectionRoute: CommercialRoofInspectionRoute,
+  CommercialRoofRepairsRoute: CommercialRoofRepairsRoute,
+  CommercialRoofReplacementRoute: CommercialRoofReplacementRoute,
+  FaqRoute: FaqRoute,
+  HowAJobRunsRoute: HowAJobRunsRoute,
+  MetalRoofProfilesRoute: MetalRoofProfilesRoute,
+  PrivacyRoute: PrivacyRoute,
+  ProjectsRoute: ProjectsRoute,
+  RetailOfficeRoofingRoute: RetailOfficeRoofingRoute,
+  RoofWalkRoute: RoofWalkRoute,
+  SchoolsCommunityRoofingRoute: SchoolsCommunityRoofingRoute,
+  StrataRoofPlannerRoute: StrataRoofPlannerRoute,
+  StrataRoofingRoute: StrataRoofingRoute,
+  TermsRoute: TermsRoute,
+  ThankYouRoute: ThankYouRoute,
+  AreasEasternSuburbsRoute: AreasEasternSuburbsRoute,
+  AreasInnerSydneyRoute: AreasInnerSydneyRoute,
+  AreasNorthShoreRoute: AreasNorthShoreRoute,
+  AreasParramattaHillsRoute: AreasParramattaHillsRoute,
+  AreasIndexRoute: AreasIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

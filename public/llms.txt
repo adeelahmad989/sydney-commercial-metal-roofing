@@ -1,0 +1,34 @@
+# Sydney Commercial Metal Roofing
+# Commercial metal roofing for strata, retail, office and school buildings
+# across Sydney, NSW, Australia.
+# Business of Primeline Roofing Pty Limited (ABN 21 690 893 022).
+# NSW Contractor Licence 490166C. $20 million public liability.
+
+## Pages
+- /: Homepage. Commercial metal roofing across Sydney.
+- /commercial-roof-replacement: Commercial metal roof replacement service.
+- /strata-roofing: Metal roof replacement for strata buildings.
+- /retail-office-roofing: Roofing for shops, offices and mixed-use buildings.
+- /schools-community-roofing: Roofing for schools, childcare and community buildings.
+- /commercial-roof-repairs: Repairs for commercial metal roofs.
+- /commercial-roof-inspection: Roof inspections and condition reports.
+- /metal-roof-profiles: KLIP-LOK vs SPANDEK vs TRIMDEK comparison.
+- /how-a-job-runs: Process from roof walk to handover.
+- /commercial-roof-cost: What changes the cost of a commercial metal roof.
+- /areas: Sydney areas covered.
+- /areas/inner-sydney: Inner Sydney service area.
+- /areas/north-shore: North Shore service area.
+- /areas/eastern-suburbs: Eastern Suburbs service area.
+- /areas/parramatta-hills: Parramatta and Hills District service area.
+- /about: Company identity and credentials.
+- /faq: Frequently asked questions.
+- /roof-walk: Book a roof walk and written scope.
+- /strata-roof-planner: Strata and commercial re-roof planner download.
+- /privacy: Privacy policy.
+- /terms: Terms of use.
+
+## Notes
+- /projects is unpublished until two genuine approved projects are supplied.
+- Contact phone and email are pending confirmation and hidden until approved.
+- All photography currently shown is licensed placeholder imagery, not
+  company project photography.

@@ -8,6 +8,10 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource/figtree/400.css";
+@import "@fontsource/figtree/700.css";
+@import "@fontsource/sora/600.css";
+@import "@fontsource/sora/700.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -28,6 +32,19 @@
  * 1. Add the variable to :root (light value) and .dark (dark value)
  * 2. Register it in @theme inline as --color-<name>: var(--<name>)
  */
+
+/* Brand tokens: strict orange / black / white / off-white palette, Figtree + Sora type. */
+@theme {
+  --color-brand-orange: oklch(0.6498 0.1947 42.39);
+  --color-brand-black: oklch(0.1776 0 0);
+  --color-brand-white: oklch(1 0 0);
+  --color-brand-off: oklch(0.9696 0.0026 106.45);
+  --color-brand-grey: oklch(0.4495 0 0);
+  --color-brand-border: oklch(0.8975 0 0);
+  --font-sans: "Figtree", system-ui, sans-serif;
+  --font-display: "Sora", "Figtree", system-ui, sans-serif;
+  --container-site: 90rem;
+}
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
@@ -90,7 +107,7 @@
   --accent-foreground: oklch(0.208 0.042 265.755);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
+  --border: oklch(0.9276 0.0058 264.53);
   --input: oklch(0.929 0.013 255.508);
   --ring: oklch(0.704 0.04 256.788);
   --chart-1: oklch(0.646 0.222 41.116);
@@ -149,8 +166,209 @@
     border-color: var(--color-border);
   }
 
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
   body {
-    background-color: var(--color-background);
-    color: var(--color-foreground);
+    background-color: var(--color-brand-white);
+    color: var(--color-brand-black);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-brand-orange);
+    color: oklch(1 0 0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  /* Scroll reveal animations (activated by the useReveal hook) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .reveal-img {
+    clip-path: inset(0 0 12% 0);
+    opacity: 0;
+    transition:
+      clip-path 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.6s ease;
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+  .reveal-img.is-visible {
+    clip-path: inset(0 0 0 0);
+    opacity: 1;
+  }
+  .animate-fade-up {
+    opacity: 0;
+    animation: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: var(--reveal-delay, 0ms);
+  }
+  .animate-bar {
+    transform-origin: left;
+    animation: bar-grow 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+  }
+  .animate-hero-zoom {
+    animation: hero-zoom 2.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bar-grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-img {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+  .animate-fade-up,
+  .animate-bar {
+    opacity: 1 !important;
+    animation: none !important;
+    transform: none !important;
+  }
+  .animate-hero-zoom {
+    animation: none !important;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site;
+  }
+  /* Desktop 64-80px, tablet 32-40px, mobile 20-24px */
+  .px-site {
+    @apply px-5 sm:px-8 md:px-10 lg:px-20;
+  }
+  .section-pad {
+    @apply py-12 sm:py-16 md:py-20 lg:py-28;
+  }
+  .eyebrow {
+    @apply text-[13px] font-bold tracking-[0.14em] uppercase text-brand-grey;
+  }
+  .eyebrow-orange {
+    @apply text-[13px] font-bold tracking-[0.14em] uppercase text-brand-orange;
+  }
+  .h1-fluid {
+    font-size: clamp(2.375rem, 6.2vw, 6rem);
+    line-height: 1.02;
+  }
+  .h1-internal-fluid {
+    font-size: clamp(2.25rem, 5vw, 4.75rem);
+    line-height: 1.04;
+  }
+  .h2-fluid {
+    font-size: clamp(1.875rem, 3.6vw, 3.625rem);
+    line-height: 1.06;
+  }
+  .h3-fluid {
+    font-size: clamp(1.5rem, 2.2vw, 2.125rem);
+    line-height: 1.15;
+  }
+  .body-fluid {
+    font-size: clamp(1rem, 1.1vw, 1.1875rem);
+    line-height: 1.55;
+  }
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-outline,
+  .btn-on-black,
+  .btn-outline-white {
+    @apply inline-flex items-center justify-center gap-2 rounded-[2px] px-7 py-4 text-[15px] font-bold font-sans transition-colors duration-200 min-h-[52px];
+  }
+  .btn-primary {
+    @apply bg-brand-orange text-white hover:bg-brand-black;
+  }
+  .btn-secondary {
+    @apply bg-brand-black text-white hover:bg-brand-orange;
+  }
+  .btn-outline {
+    @apply border border-brand-black text-brand-black hover:border-brand-orange hover:text-brand-orange;
+  }
+  .btn-on-black {
+    @apply bg-brand-orange text-white hover:bg-white hover:text-brand-black;
+  }
+  .btn-outline-white {
+    @apply border border-white/40 text-white hover:border-white;
+  }
+  .input-field {
+    @apply w-full rounded-[2px] border border-brand-border bg-white px-4 py-3.5 text-[16px] text-brand-black placeholder:text-brand-grey/60 focus:border-brand-orange focus:outline-hidden focus:ring-1 focus:ring-brand-orange transition-colors min-h-[52px];
+  }
+  .label-field {
+    @apply block text-[14px] font-bold text-brand-black mb-1.5;
+  }
+  .prose-editorial {
+    @apply text-brand-grey space-y-5;
+    font-size: clamp(1rem, 1.1vw, 1.1875rem);
+    line-height: 1.55;
   }
 }
