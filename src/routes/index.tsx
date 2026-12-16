@@ -148,7 +148,7 @@ function Home() {
             </h1>
             <p
               data-testid="hero-intro"
-              className="glass-glow mt-6 flex max-w-xl items-start gap-3 rounded-[8px] px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
+              className="glass-glow mt-6 flex max-w-xl items-start gap-3 rounded-[3.7px] px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
               style={{ '--reveal-delay': '180ms' } as React.CSSProperties}
             >
               <House size={22} aria-hidden="true" className="mt-1 shrink-0 text-brand-orange" />
