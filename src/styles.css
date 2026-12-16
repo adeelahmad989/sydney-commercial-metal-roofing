@@ -422,7 +422,7 @@
     @apply text-[13px] font-bold tracking-[0.14em] uppercase text-brand-orange;
   }
   .h1-fluid {
-    font-size: clamp(2.125rem, 4.6vw, 4.5rem);
+    font-size: clamp(1.875rem, 3.8vw, 3.5rem);
     line-height: 1.05;
   }
   .h1-internal-fluid {

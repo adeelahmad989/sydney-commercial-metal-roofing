@@ -47,11 +47,11 @@ export const analytics = {
   ga4Id: null as string | null,
 };
 
-/** Standard VIGS footer credits. */
+/** Website-specific footer credits. */
 export const footerCredits = {
-  vigs: { label: 'VIGS', url: null as string | null },
+  copyright: '© 2026 Vigs IP Pty Ltd',
   marketing: {
-    label: 'Digital Grace',
+    label: 'digitalgracemarketing.com.au',
     url: 'https://www.digitalgracemarketing.com.au/' as string | null,
   },
 };

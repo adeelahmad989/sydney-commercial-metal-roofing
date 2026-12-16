@@ -129,7 +129,7 @@ function Home() {
           width={1792}
           height={1008}
           fetchPriority="high"
-          className="absolute inset-0 -z-10 h-full w-full object-cover animate-hero-zoom"
+          className="absolute inset-0 -z-10 h-full w-full object-cover"
         />
         <div
           aria-hidden="true"
@@ -137,19 +137,17 @@ function Home() {
         />
         <div className="container-site px-site w-full">
           <div className="max-w-3xl py-16 sm:py-20 lg:py-24">
-            <p className="eyebrow-orange animate-fade-up" style={{ '--reveal-delay': '0ms' } as React.CSSProperties}>
+            <p className="eyebrow-orange">
               Commercial Metal Roofing / Sydney NSW
             </p>
             <h1
-              className="mt-4 h1-fluid font-bold text-white animate-fade-up"
-              style={{ '--reveal-delay': '90ms' } as React.CSSProperties}
+              className="mt-4 h1-fluid font-bold text-white"
             >
               Commercial Metal Roofing Across Sydney
             </h1>
             <p
               data-testid="hero-intro"
-              className="glass-glow mt-6 flex max-w-xl items-start gap-3 rounded-[3.7px] px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
-              style={{ '--reveal-delay': '180ms' } as React.CSSProperties}
+              className="glass-glow mt-6 flex max-w-xl items-start gap-3 rounded-[3.7px] px-5 py-4 body-fluid text-white sm:px-6 sm:py-5"
             >
               <House size={22} aria-hidden="true" className="mt-1 shrink-0 text-brand-orange" />
               <span>
@@ -158,8 +156,7 @@ function Home() {
               </span>
             </p>
             <div
-              className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center animate-fade-up"
-              style={{ '--reveal-delay': '270ms' } as React.CSSProperties}
+              className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center"
             >
               <Link to="/roof-walk" className="btn-primary w-full sm:w-auto">
                 Book a Roof Walk

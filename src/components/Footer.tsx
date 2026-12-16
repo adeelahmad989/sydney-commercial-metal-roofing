@@ -109,11 +109,10 @@ export function Footer() {
             </div>
             <div className="flex flex-col gap-1.5 text-sm text-white/75 lg:items-end lg:text-right">
               <p>
-                Intellectual Property (IP):{' '}
-                <span className="font-bold text-white">{footerCredits.vigs.label}</span>
+                <span className="font-bold text-white">{footerCredits.copyright}</span>
               </p>
               <p>
-                Marketing:{' '}
+                Marketing by{' '}
                 {footerCredits.marketing.url ? (
                   <a
                     href={footerCredits.marketing.url}

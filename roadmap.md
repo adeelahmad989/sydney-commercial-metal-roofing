@@ -1,2 +1,2 @@
 # Current tasks
-- No open tasks. The favicon and home page sharing image were verified in the running site.
+- No open tasks. Replacement footer credits, static home opening section and smaller heading verified on desktop and phone screens.
