@@ -40,7 +40,7 @@ function InnerSydney() {
         title="Commercial Metal Roofing in Inner Sydney"
         intro="From the CBD fringe through Surry Hills and Alexandria to the Inner West, Inner Sydney roofs sit on older buildings, tighter sites and planning controls that reward careful scoping."
         image={img.innerSydney}
-        imageAlt="Inner Sydney streetscape, development placeholder photography"
+        imageAlt="Inner Sydney commercial rooftops with the CBD skyline behind, illustrative image"
         breadcrumbs={crumb}
         imageSide="right"
       />

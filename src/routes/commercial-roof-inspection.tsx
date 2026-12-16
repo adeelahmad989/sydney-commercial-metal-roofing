@@ -10,7 +10,7 @@ const data: ServicePageData = {
   h1: "Commercial Roof Inspections and Condition Reports",
   intro: "A roof walk gives you the facts before you commit money: what condition the roof is in, what failed, what it means, and whether repair or replacement is the right call.",
   image: img.roofWalkShadow,
-  imageAlt: "Roof inspection in progress on a commercial building, development placeholder photography",
+  imageAlt: "Roof inspector walking a commercial metal roof with a tablet, illustrative image",
   imageSide: "left",
   whoFor: {
     heading: 'Who this is for',

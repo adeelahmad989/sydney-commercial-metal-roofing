@@ -40,7 +40,7 @@ function ParramattaHills() {
         title="Commercial Metal Roofing in Parramatta and the Hills"
         intro="Parramatta, Castle Hill, Norwest and Baulkham Hills concentrate some of Sydney's most active commercial growth, and the re-roofing needs that come with it."
         image={img.parramatta}
-        imageAlt="Parramatta and Hills District buildings, development placeholder photography"
+        imageAlt="Commercial rooftops in western Sydney with the Parramatta skyline behind, illustrative image"
         breadcrumbs={crumb}
         imageSide="right"
       />

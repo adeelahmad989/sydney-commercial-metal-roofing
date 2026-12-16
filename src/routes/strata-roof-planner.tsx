@@ -133,7 +133,7 @@ function StrataRoofPlanner() {
                 src={img.rooferCherryPicker(1400)}
                 srcSet={srcSet(img.rooferCherryPicker)}
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                alt="Roofing inspection in progress, development placeholder photography"
+                alt="Boom lift giving roof access beside a strata apartment block, illustrative image"
                 width={1400}
                 height={933}
                 loading="lazy"

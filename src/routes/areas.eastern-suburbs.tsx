@@ -40,7 +40,7 @@ function EasternSuburbs() {
         title="Commercial and Strata Roofing in the Eastern Suburbs"
         intro="Bondi Junction, Randwick, Maroubra and Coogee combine dense strata and retail stock with coastal conditions that shape every roofing decision, from coating selection to drainage design."
         image={img.easternSuburbs}
-        imageAlt="Eastern Suburbs building, development placeholder photography"
+        imageAlt="Eastern Suburbs apartment and shop rooftops beside the beach, illustrative image"
         breadcrumbs={crumb}
         imageSide="right"
       />

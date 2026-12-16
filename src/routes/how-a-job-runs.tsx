@@ -47,7 +47,7 @@ function HowAJobRuns() {
         title="How a Commercial Re-Roof Runs, Step by Step"
         intro="Commercial re-roofing fails on process more than it fails on product. This is the process: five stages from the first roof walk to documented handover, built for buildings that stay occupied while the work happens."
         image={img.workersSilhouette}
-        imageAlt="Roofing workers on a commercial roof, development placeholder photography"
+        imageAlt="Roofing crew laying new metal sheets on a commercial roof, illustrative image"
         breadcrumbs={crumb}
         imageSide="right"
       />

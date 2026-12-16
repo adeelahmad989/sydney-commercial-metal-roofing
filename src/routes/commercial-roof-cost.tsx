@@ -45,7 +45,7 @@ function CommercialRoofCost() {
         title="What Changes the Cost of a Commercial Metal Roof"
         intro="No honest contractor can price a commercial re-roof from a calculator. What we can do is show you exactly which factors move the number, so you know what you are paying for and why two quotes for the same building can differ."
         image={img.warehousesAerial}
-        imageAlt="Aerial view of commercial warehouse roofs, development placeholder photography"
+        imageAlt="Aerial view of commercial metal roofs, illustrative image"
         breadcrumbs={crumb}
         imageSide="right"
       />

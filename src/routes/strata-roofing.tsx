@@ -10,7 +10,7 @@ const data: ServicePageData = {
   h1: "Strata Metal Roof Replacement",
   intro: "Strata roofs involve committees, managers, residents and budgets. We write the scope so it can be tabled, understood and approved, then stage the work around the people living below it.",
   image: img.strataFacade,
-  imageAlt: "Modern strata apartment building facade, development placeholder photography",
+  imageAlt: "Brick strata apartment block with a new charcoal metal roof, illustrative image",
   imageSide: "left",
   whoFor: {
     heading: 'Who this is for',

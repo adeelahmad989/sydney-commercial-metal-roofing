@@ -41,7 +41,7 @@ function NorthShore() {
         title="Commercial and Strata Roofing on the North Shore"
         intro="From North Sydney through Chatswood and St Leonards to Hornsby, the North Shore's commercial centres run on strata and office buildings that need roofs replaced around the people inside them."
         image={img.northSydney}
-        imageAlt="North Shore commercial buildings, development placeholder photography"
+        imageAlt="North Shore apartment and commercial rooftops with the Harbour Bridge beyond, illustrative image"
         breadcrumbs={crumb}
         imageSide="left"
       />

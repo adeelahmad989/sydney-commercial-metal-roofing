@@ -39,7 +39,7 @@ export function seoHead({ title, description, path, robots = 'index, follow', im
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: title },
       { name: 'twitter:description', content: description },
-      ...(image
+      ...(image?.startsWith('http')
         ? [
             { property: 'og:image', content: image },
             { name: 'twitter:image', content: image },

@@ -12,28 +12,28 @@ const areas = [
     to: '/areas/inner-sydney' as const,
     body: 'CBD fringe, Surry Hills, Alexandria and the Inner West: older commercial stock, heritage overlays and tight access.',
     image: img.innerSydney,
-    alt: 'Inner Sydney streetscape, development placeholder photography',
+    alt: 'Inner Sydney commercial rooftops with the CBD skyline behind, illustrative image',
   },
   {
     name: 'North Shore',
     to: '/areas/north-shore' as const,
     body: 'North Sydney, Chatswood, St Leonards and Hornsby: established strata stock and commercial centres.',
     image: img.northSydney,
-    alt: 'North Shore commercial buildings, development placeholder photography',
+    alt: 'North Shore apartment and commercial rooftops with the Harbour Bridge beyond, illustrative image',
   },
   {
     name: 'Eastern Suburbs',
     to: '/areas/eastern-suburbs' as const,
     body: 'Bondi Junction, Randwick, Maroubra and Coogee: coastal exposure and dense strata and retail buildings.',
     image: img.easternSuburbs,
-    alt: 'Eastern Suburbs building, development placeholder photography',
+    alt: 'Eastern Suburbs apartment and shop rooftops beside the beach, illustrative image',
   },
   {
     name: 'Parramatta and the Hills',
     to: '/areas/parramatta-hills' as const,
     body: 'Parramatta, Castle Hill, Norwest and Baulkham Hills: growing commercial centres and large strata stock.',
     image: img.parramatta,
-    alt: 'Parramatta and Hills District buildings, development placeholder photography',
+    alt: 'Commercial rooftops in western Sydney with the Parramatta skyline behind, illustrative image',
   },
 ];
 

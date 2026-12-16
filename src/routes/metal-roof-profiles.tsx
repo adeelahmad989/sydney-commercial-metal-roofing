@@ -14,7 +14,7 @@ const profiles = [
     considerations:
       'Whether KLIP-LOK suits your roof depends on pitch, structure and sheet length. These are confirmed against current Lysaght documentation during scoping rather than assumed.',
     image: img.profileCloseup,
-    alt: 'Close-up of metal roof sheeting, development placeholder photography',
+    alt: 'Close-up of a concealed-fix metal roof profile with no visible fasteners, illustrative image',
   },
   {
     name: 'Lysaght SPANDEK',
@@ -32,7 +32,7 @@ const profiles = [
     considerations:
       'TRIMDEK performance depends on span, pitch and fixing. The written scope confirms the application against current Lysaght documentation for your structure.',
     image: img.profileSunlight,
-    alt: 'Trapezoidal metal roof sheeting in sunlight, development placeholder photography',
+    alt: 'Close-up of trapezoidal metal roof sheeting in sunlight, illustrative image',
   },
 ];
 
@@ -44,7 +44,7 @@ function MetalRoofProfiles() {
         title="Choosing a Commercial Metal Roof Profile"
         intro="KLIP-LOK, SPANDEK and TRIMDEK are the profiles you will most often meet on Sydney commercial roofs. Here is what each one does, in plain language, so you can follow the conversation when a profile is recommended."
         image={img.profileSunlight}
-        imageAlt="Metal roof sheeting profile detail, development placeholder photography"
+        imageAlt="Close-up of trapezoidal metal roof sheeting in sunlight, illustrative image"
         breadcrumbs={crumb}
         imageSide="right"
       />

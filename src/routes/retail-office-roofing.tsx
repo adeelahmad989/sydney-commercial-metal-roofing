@@ -10,7 +10,7 @@ const data: ServicePageData = {
   h1: "Metal Roofing for Shops, Offices and Mixed-Use Buildings",
   intro: "A shop or office roof is replaced while the business below keeps operating. We plan fit-out protection, tenant notices and staging so trading interruptions are the exception, not the default.",
   image: img.officeFacade,
-  imageAlt: "Modern office building exterior, development placeholder photography",
+  imageAlt: "Two-storey retail and office building with a metal roof and rooftop plant, illustrative image",
   imageSide: "right",
   whoFor: {
     heading: 'Who this is for',

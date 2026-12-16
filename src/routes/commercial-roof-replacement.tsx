@@ -10,7 +10,7 @@ const data: ServicePageData = {
   h1: "Commercial Metal Roof Replacement",
   intro: "A commercial re-roof is a building project, not a quick patch. We scope it in writing, stage it around the people inside, and hand over documentation you can file with confidence.",
   image: img.warehouseAerial,
-  imageAlt: "Aerial view of commercial warehouse roofs, development placeholder photography",
+  imageAlt: "Commercial roof part-way through replacement with new metal sheeting, illustrative image",
   imageSide: "right",
   whoFor: {
     heading: 'Who this is for',

@@ -14,14 +14,14 @@ const audiences = [
     body: 'Metal re-roofs for owners corporations and strata managers, planned around committees, residents and capital works budgets.',
     to: '/strata-roofing' as const,
     image: img.strataFacade,
-    alt: 'Modern apartment building facade, development placeholder photography',
+    alt: 'Brick strata apartment block with a new charcoal metal roof, illustrative image',
   },
   {
     title: 'Retail and Office',
     body: 'Re-roofs for shops, offices and mixed-use buildings, staged to keep tenancies trading wherever practical.',
     to: '/retail-office-roofing' as const,
     image: img.officeFacade,
-    alt: 'Modern commercial building exterior, development placeholder photography',
+    alt: 'Two-storey retail and office building with a metal roof and rooftop plant, illustrative image',
   },
   {
     title: 'Schools and Community',
@@ -35,7 +35,7 @@ const audiences = [
     body: 'Condition reports, repairs and full replacements for owner-managed commercial buildings across Sydney.',
     to: '/commercial-roof-inspection' as const,
     image: img.warehouseAerial,
-    alt: 'Aerial view of warehouse roofs, development placeholder photography',
+    alt: 'Commercial roof part-way through replacement with new metal sheeting, illustrative image',
   },
 ];
 
@@ -63,7 +63,7 @@ const profiles = [
     body: 'A concealed-fix profile widely used on commercial roofs where a clean, uncluttered appearance and long sheets are wanted.',
     to: '/metal-roof-profiles' as const,
     image: img.profileCloseup,
-    alt: 'Close-up of metal roof sheeting profile, development placeholder photography',
+    alt: 'Close-up of a concealed-fix metal roof profile with no visible fasteners, illustrative image',
   },
   {
     name: 'Lysaght SPANDEK',
@@ -77,7 +77,7 @@ const profiles = [
     body: 'A trapezoidal profile commonly specified for commercial buildings across Australia.',
     to: '/metal-roof-profiles' as const,
     image: img.profileSunlight,
-    alt: 'Metal roof sheeting in sunlight, development placeholder photography',
+    alt: 'Close-up of trapezoidal metal roof sheeting in sunlight, illustrative image',
   },
 ];
 
@@ -92,10 +92,10 @@ const priceFactors = [
 ];
 
 const areas = [
-  { name: 'Inner Sydney', to: '/areas/inner-sydney' as const, image: img.innerSydney, alt: 'Inner Sydney streetscape, development placeholder photography' },
-  { name: 'North Shore', to: '/areas/north-shore' as const, image: img.northSydney, alt: 'North Shore apartment building, development placeholder photography' },
-  { name: 'Eastern Suburbs', to: '/areas/eastern-suburbs' as const, image: img.easternSuburbs, alt: 'Eastern Suburbs building, development placeholder photography' },
-  { name: 'Parramatta and the Hills', to: '/areas/parramatta-hills' as const, image: img.parramatta, alt: 'Parramatta and Hills District buildings, development placeholder photography' },
+  { name: 'Inner Sydney', to: '/areas/inner-sydney' as const, image: img.innerSydney, alt: 'Inner Sydney commercial rooftops with the CBD skyline behind, illustrative image' },
+  { name: 'North Shore', to: '/areas/north-shore' as const, image: img.northSydney, alt: 'North Shore apartment and commercial rooftops with the Harbour Bridge beyond, illustrative image' },
+  { name: 'Eastern Suburbs', to: '/areas/eastern-suburbs' as const, image: img.easternSuburbs, alt: 'Eastern Suburbs apartment and shop rooftops beside the beach, illustrative image' },
+  { name: 'Parramatta and the Hills', to: '/areas/parramatta-hills' as const, image: img.parramatta, alt: 'Commercial rooftops in western Sydney with the Parramatta skyline behind, illustrative image' },
 ];
 
 const faqs = [
@@ -233,7 +233,7 @@ function Home() {
                 src={img.workersSilhouette(1400)}
                 srcSet={srcSet(img.workersSilhouette)}
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                alt="Roofing workers on a commercial roof, development placeholder photography"
+                alt="Roofing crew laying new metal sheets on a commercial roof, illustrative image"
                 width={1400}
                 height={933}
                 loading="lazy"
