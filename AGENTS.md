@@ -32,3 +32,4 @@ use the editor.
 ## Project rules
 - Fonts: declare `@font-face` in `src/styles.css` with relative URLs into `node_modules/@fontsource/<family>/files/`; do not `@import` the @fontsource CSS entry points. Why: their `./files/` URLs are not rebased in the dev server, so the fonts 404 in preview.
 - The site-wide sticky CTA lives in `src/components/StickyCta.tsx`, mounted once in `__root.tsx`. Why: one place controls where it hides.
+- Home sharing metadata uses a cropped CDN copy of the displayed roofing image on the leaf route, not the root layout. Why: social previews need a small, absolute image URL without overriding other pages.

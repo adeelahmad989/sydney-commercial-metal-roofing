@@ -7,6 +7,7 @@ import { CredentialsStrip, CtaSection } from '@/components/SharedSections';
 import { site } from '@/config/site';
 import { useReveal } from '@/hooks/useReveal';
 import heroImage from '@/assets/sydney-metal-roof-hero.jpg.asset.json';
+import sharingImage from '@/assets/sydney-roof-sharing.jpg.asset.json';
 
 const audiences = [
   {
@@ -509,6 +510,7 @@ export const Route = createFileRoute('/')({
       title: "Commercial Metal Roofing Sydney | Re-Roofs & New Roofs",
       description: "Metal re-roofs for strata, retail, office and school buildings across Sydney. Written scopes, staged installation and licensed NSW contractors. Book a roof walk.",
       path: "/",
+      image: `${site.domain}${sharingImage.url}`,
       jsonLd: [
           roofContractorSchema(),
           {

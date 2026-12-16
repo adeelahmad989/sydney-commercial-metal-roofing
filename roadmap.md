@@ -1,2 +1,2 @@
 # Current tasks
-- No open tasks. The subtler corners and small roofing icon were checked on desktop and phone screens.
+- No open tasks. The favicon and home page sharing image were verified in the running site.
