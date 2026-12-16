@@ -107,8 +107,11 @@ export function Footer() {
                 </Link>
               </div>
             </div>
-            <div className="flex flex-col gap-1 text-[13px] text-white/50 lg:items-end lg:text-right">
-              <p>Intellectual Property (IP): {footerCredits.vigs.label}</p>
+            <div className="flex flex-col gap-1.5 text-sm text-white/75 lg:items-end lg:text-right">
+              <p>
+                Intellectual Property (IP):{' '}
+                <span className="font-bold text-white">{footerCredits.vigs.label}</span>
+              </p>
               <p>
                 Marketing:{' '}
                 {footerCredits.marketing.url ? (
@@ -116,12 +119,12 @@ export function Footer() {
                     href={footerCredits.marketing.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="underline underline-offset-4 hover:text-white transition-colors"
+                    className="font-bold text-white underline underline-offset-4 hover:text-brand-orange transition-colors"
                   >
                     {footerCredits.marketing.label}
                   </a>
                 ) : (
-                  footerCredits.marketing.label
+                  <span className="font-bold text-white">{footerCredits.marketing.label}</span>
                 )}
               </p>
             </div>
