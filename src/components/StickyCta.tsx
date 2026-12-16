@@ -1,12 +1,15 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from '@tanstack/react-router';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, CalendarCheck, Calculator, ClipboardList, Phone, Route as RouteIcon } from 'lucide-react';
 import { site } from '@/config/site';
 
 /** Pages where the visitor is already booking, so the bar would only get in the way. */
 const HIDDEN_ON = ['/roof-walk', '/thank-you'];
 
-/** Frosted-glass call-to-action bar pinned to the bottom of the screen after the first scroll. */
+/**
+ * Site-wide sticky calls to action, shown after the first scroll: a glass bar pinned to the
+ * bottom of the screen and, on wide screens, a glowing quick-action rail on the right edge.
+ */
 export function StickyCta() {
   const { pathname } = useLocation();
   const [visible, setVisible] = useState(false);
@@ -29,7 +32,50 @@ export function StickyCta() {
 
   if (HIDDEN_ON.includes(pathname)) return null;
 
+  const tab = visible ? 0 : -1;
+  const railItem =
+    'flex w-[60px] flex-col items-center gap-1.5 rounded-xl px-1 py-2.5 text-center text-[10px] font-semibold leading-tight text-white/85 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-brand-orange';
+
   return (
+    <>
+    <nav
+      aria-label="Quick actions"
+      aria-hidden={!visible}
+      data-testid="sticky-rail"
+      data-visible={visible}
+      className={`fixed right-1.5 top-1/2 z-40 hidden -translate-y-1/2 transition-all duration-300 lg:block ${
+        visible ? 'opacity-100' : 'pointer-events-none translate-x-6 opacity-0'
+      }`}
+    >
+      <div className="glass-dark-glow flex flex-col gap-1 rounded-2xl p-1">
+        <Link
+          to="/roof-walk"
+          tabIndex={tab}
+          className="flex w-[60px] flex-col items-center gap-1.5 rounded-xl bg-brand-orange px-2 py-3 text-center text-[10px] font-bold leading-tight text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-white"
+        >
+          <CalendarCheck size={20} aria-hidden="true" />
+          Book a Roof Walk
+        </Link>
+        {site.phone && (
+          <a href={`tel:${site.phone.replace(/\s/g, '')}`} tabIndex={tab} className={railItem}>
+            <Phone size={20} aria-hidden="true" />
+            Call Us
+          </a>
+        )}
+        <Link to="/commercial-roof-cost" tabIndex={tab} className={railItem}>
+          <Calculator size={20} aria-hidden="true" />
+          Cost Guide
+        </Link>
+        <Link to="/strata-roof-planner" tabIndex={tab} className={railItem}>
+          <ClipboardList size={20} aria-hidden="true" />
+          Strata Planner
+        </Link>
+        <Link to="/how-a-job-runs" tabIndex={tab} className={railItem}>
+          <RouteIcon size={20} aria-hidden="true" />
+          How a Job Runs
+        </Link>
+      </div>
+    </nav>
     <aside
       aria-label="Book a roof walk"
       aria-hidden={!visible}
@@ -77,5 +123,6 @@ export function StickyCta() {
         </div>
       </div>
     </aside>
+    </>
   );
 }

@@ -147,7 +147,7 @@ function Home() {
             </h1>
             <p
               data-testid="hero-intro"
-              className="glass mt-6 max-w-xl rounded-[2px] px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
+              className="glass-glow mt-6 max-w-xl rounded-2xl px-5 py-4 body-fluid text-white animate-fade-up sm:px-6 sm:py-5"
               style={{ '--reveal-delay': '180ms' } as React.CSSProperties}
             >
               Metal re-roofs for strata, retail, office and school buildings, scoped in writing

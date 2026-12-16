@@ -335,6 +335,27 @@
   box-shadow: 0 16px 48px -16px color-mix(in oklab, var(--color-brand-black) 80%, transparent);
 }
 
+/* Glass panels with an orange glowing edge. Complete utilities: do not stack with glass. */
+@utility glass-glow {
+  background-color: color-mix(in oklab, var(--color-brand-white) 12%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-brand-orange) 80%, transparent);
+  backdrop-filter: blur(14px) saturate(140%);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--color-brand-orange) 35%, transparent),
+    0 0 30px -2px color-mix(in oklab, var(--color-brand-orange) 70%, transparent),
+    0 16px 48px -16px color-mix(in oklab, var(--color-brand-black) 80%, transparent);
+}
+
+@utility glass-dark-glow {
+  background-color: color-mix(in oklab, var(--color-brand-black) 78%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-brand-orange) 80%, transparent);
+  backdrop-filter: blur(16px) saturate(140%);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--color-brand-orange) 35%, transparent),
+    0 0 30px -2px color-mix(in oklab, var(--color-brand-orange) 70%, transparent),
+    0 16px 48px -16px color-mix(in oklab, var(--color-brand-black) 80%, transparent);
+}
+
 @keyframes fade-up {
   from {
     opacity: 0;
