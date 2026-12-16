@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router';
 import { site, footerCredits } from '@/config/site';
+import { Wordmark } from '@/components/Wordmark';
 
 const serviceLinks = [
   { label: 'Commercial Roof Replacement', to: '/commercial-roof-replacement' as const },
@@ -25,9 +26,9 @@ export function Footer() {
       <div className="container-site px-site">
         <div className="grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr] lg:gap-8 lg:py-20">
           <div>
-            <p className="text-[22px] font-bold leading-tight max-w-xs">
-              Sydney Commercial Metal Roofing
-            </p>
+            <Link to="/" aria-label="Sydney Commercial Metal Roofing home" className="inline-block">
+              <Wordmark light size="lg" />
+            </Link>
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-white/70">
               Metal re-roofs for strata, retail, office and school buildings across{' '}
               {site.serviceArea}

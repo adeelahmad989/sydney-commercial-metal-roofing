@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Fonts: declare `@font-face` in `src/styles.css` with relative URLs into `node_modules/@fontsource/<family>/files/`; do not `@import` the @fontsource CSS entry points. Why: their `./files/` URLs are not rebased in the dev server, so the fonts 404 in preview.
+- The site-wide sticky CTA lives in `src/components/StickyCta.tsx`, mounted once in `__root.tsx`. Why: one place controls where it hides.

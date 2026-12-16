@@ -39,8 +39,8 @@ export function StickyCta() {
         visible ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-6 opacity-0'
       }`}
     >
-      <div className="glass-dark mx-auto flex max-w-4xl items-center justify-between gap-3 rounded-[2px] p-2.5 pl-4 sm:gap-6 sm:p-3 sm:pl-6">
-        <div className="min-w-0">
+      <div className="glass-dark mx-auto flex max-w-4xl items-center justify-between gap-3 rounded-[2px] p-2.5 sm:gap-6 sm:p-3 sm:pl-6">
+        <div className="hidden min-w-0 sm:block">
           <p className="truncate font-display text-[15px] font-bold text-white sm:text-[17px]">
             Planning a commercial re-roof?
           </p>
@@ -48,7 +48,7 @@ export function StickyCta() {
             Written scope, staging plan and price after one roof walk.
           </p>
         </div>
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="flex w-full shrink-0 items-center gap-2 sm:w-auto">
           {site.phone ? (
             <a
               href={`tel:${site.phone.replace(/\s/g, '')}`}
@@ -69,7 +69,7 @@ export function StickyCta() {
           <Link
             to="/roof-walk"
             tabIndex={visible ? 0 : -1}
-            className="btn-on-black !min-h-[44px] !px-4 !py-2.5 sm:!px-6"
+            className="btn-on-black !min-h-[44px] w-full !px-4 !py-2.5 sm:w-auto sm:!px-6"
           >
             Book a Roof Walk
             <ArrowRight size={17} aria-hidden="true" />
