@@ -34,7 +34,7 @@ export function StickyCta() {
 
   const tab = visible ? 0 : -1;
   const railItem =
-    'flex w-[60px] flex-col items-center gap-1.5 rounded-xl px-1 py-2.5 text-center text-[10px] font-semibold leading-tight text-white/85 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-brand-orange';
+    'flex w-[56px] flex-col items-center gap-1 rounded-lg px-1 py-2 text-center text-[10px] font-semibold leading-tight text-brand-white/85 transition-colors hover:bg-brand-white/10 hover:text-brand-white focus-visible:outline-2 focus-visible:outline-brand-orange';
 
   return (
     <>
@@ -47,32 +47,33 @@ export function StickyCta() {
         visible ? 'opacity-100' : 'pointer-events-none translate-x-6 opacity-0'
       }`}
     >
-      <div className="glass-dark-glow flex flex-col gap-1 rounded-2xl p-1">
+      <div className="glass-dark-glow flex flex-col gap-0.5 rounded-xl p-1">
         <Link
           to="/roof-walk"
+          aria-label="Book a Roof Walk"
           tabIndex={tab}
-          className="flex w-[60px] flex-col items-center gap-1.5 rounded-xl bg-brand-orange px-2 py-3 text-center text-[10px] font-bold leading-tight text-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-white"
+          className="flex w-[56px] flex-col items-center gap-1 rounded-lg bg-brand-orange px-1 py-2 text-center text-[10px] font-bold leading-tight text-brand-white transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-brand-white"
         >
-          <CalendarCheck size={20} aria-hidden="true" />
-          Book a Roof Walk
+          <CalendarCheck size={18} aria-hidden="true" />
+          Roof Walk
         </Link>
         {site.phone && (
           <a href={`tel:${site.phone.replace(/\s/g, '')}`} tabIndex={tab} className={railItem}>
-            <Phone size={20} aria-hidden="true" />
+            <Phone size={18} aria-hidden="true" />
             Call Us
           </a>
         )}
         <Link to="/commercial-roof-cost" tabIndex={tab} className={railItem}>
-          <Calculator size={20} aria-hidden="true" />
+          <Calculator size={18} aria-hidden="true" />
           Cost Guide
         </Link>
-        <Link to="/strata-roof-planner" tabIndex={tab} className={railItem}>
-          <ClipboardList size={20} aria-hidden="true" />
-          Strata Planner
+        <Link to="/strata-roof-planner" aria-label="Strata Planner" tabIndex={tab} className={railItem}>
+          <ClipboardList size={18} aria-hidden="true" />
+          Planner
         </Link>
-        <Link to="/how-a-job-runs" tabIndex={tab} className={railItem}>
-          <RouteIcon size={20} aria-hidden="true" />
-          How a Job Runs
+        <Link to="/how-a-job-runs" aria-label="How a Job Runs" tabIndex={tab} className={railItem}>
+          <RouteIcon size={18} aria-hidden="true" />
+          Process
         </Link>
       </div>
     </nav>
