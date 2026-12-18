@@ -48,8 +48,8 @@ function RoofWalk() {
       <main>
         <section className="bg-brand-off">
           <div className="container-site px-site">
-            <div className="grid lg:grid-cols-[55fr_45fr] lg:gap-16">
-              <div className="py-12 lg:py-20">
+            <div className="grid lg:grid-cols-[minmax(0,46fr)_minmax(0,54fr)] lg:gap-8">
+              <div className="min-w-0 py-12 lg:py-20">
                 <p className="eyebrow-orange">Roof Walk</p>
                 <h1 className="mt-3 h1-internal-fluid font-bold text-brand-black">
                   Book a Roof Walk and Written Scope
@@ -96,8 +96,8 @@ function RoofWalk() {
               </div>
 
               {/* Booking / form column */}
-              <div className="bg-white border-x border-brand-border lg:border-x-0 lg:border-l py-12 lg:py-20 lg:pl-16 lg:pr-0">
-                <div className="px-5 sm:px-8 lg:px-0">
+              <div className="min-w-0 bg-white border-x border-brand-border py-12 lg:py-20">
+                <div className="px-4 sm:px-6 lg:px-8">
                   <h2 className="text-[26px] font-bold">Tell us about the building</h2>
                   <p className="mt-3 text-[15px] leading-relaxed text-brand-grey">
                     Complete our enquiry form to request a roof walk. Your details are sent
