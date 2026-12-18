@@ -1,6 +1,4 @@
-import { useState } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
-import { ArrowRight, Building2, Home, Lock } from 'lucide-react';
 import { seoHead, roofContractorSchema, breadcrumbSchema } from '@/lib/seo';
 import { Wordmark } from '@/components/Wordmark';
 import { site, ghl } from '@/config/site';
@@ -25,18 +23,7 @@ const steps = [
   },
 ];
 
-const buildingTypes = ['Strata', 'Retail', 'Office', 'School or childcare', 'Community', 'Industrial or warehouse', 'Other'];
-
 function RoofWalk() {
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    // Preview mode: no live submission, no data stored. Replace with the GHL
-    // form integration when genuine configuration details are supplied.
-    setSubmitted(true);
-  };
-
   return (
     <>
       {/* Minimal brand header: no competing navigation */}
@@ -110,108 +97,29 @@ function RoofWalk() {
 
               {/* Booking / form column */}
               <div className="bg-white border-x border-brand-border lg:border-x-0 lg:border-l py-12 lg:py-20 lg:pl-16 lg:pr-0">
-                <div className="lg:pr-20">
-                  {ghl.bookingCalendarUrl ? (
-                    /* GHL booking calendar loads here once configured. */
-                    <div id="ghl-booking" />
-                  ) : (
-                    <>
-                      <h2 className="text-[26px] font-bold">Tell us about the building</h2>
-                      <p className="mt-3 text-[15px] leading-relaxed text-brand-grey">
-                        Complete the form and we will be in touch to arrange a time. Your details
-                        are not submitted or stored in this development preview.
-                      </p>
-
-                      {submitted ? (
-                        <div className="mt-8 border border-brand-border bg-brand-off p-8" role="status">
-                          <p className="text-[19px] font-bold">Preview mode</p>
-                          <p className="mt-3 text-[15px] leading-relaxed text-brand-grey">
-                            Form submissions are not connected yet. When the booking system is
-                            activated, this step will confirm your request and next available
-                            times. No details you entered have been stored or sent.
-                          </p>
-                        </div>
-                      ) : (
-                        <form onSubmit={handleSubmit} className="mt-8 space-y-5" noValidate={false}>
-                          <div className="grid gap-5 sm:grid-cols-2">
-                            <div>
-                              <label htmlFor="fullName" className="label-field">Full name</label>
-                              <input id="fullName" name="fullName" type="text" autoComplete="name" required className="input-field" />
-                            </div>
-                            <div>
-                              <label htmlFor="role" className="label-field">Role</label>
-                              <select id="role" name="role" required className="input-field" defaultValue="">
-                                <option value="" disabled>Select role</option>
-                                <option>Owner</option>
-                                <option>Strata committee member</option>
-                                <option>Strata manager</option>
-                                <option>Property manager</option>
-                                <option>Principal or business manager</option>
-                                <option>Building manager</option>
-                                <option>Other</option>
-                              </select>
-                            </div>
-                          </div>
-
-                          <div className="grid gap-5 sm:grid-cols-2">
-                            <div>
-                              <label htmlFor="buildingType" className="label-field">Building type</label>
-                              <select id="buildingType" name="buildingType" required className="input-field" defaultValue="">
-                                <option value="" disabled>Select type</option>
-                                {buildingTypes.map((t) => (
-                                  <option key={t}>{t}</option>
-                                ))}
-                              </select>
-                            </div>
-                            <div>
-                              <label htmlFor="suburb" className="label-field">Suburb</label>
-                              <input id="suburb" name="suburb" type="text" autoComplete="address-level2" required className="input-field" />
-                            </div>
-                          </div>
-
-                          <div className="grid gap-5 sm:grid-cols-2">
-                            <div>
-                              <label htmlFor="levels" className="label-field">Number of levels</label>
-                              <input id="levels" name="levels" type="number" min="1" required className="input-field" />
-                            </div>
-                            <div>
-                              <label htmlFor="timeframe" className="label-field">Timeframe</label>
-                              <select id="timeframe" name="timeframe" required className="input-field" defaultValue="">
-                                <option value="" disabled>Select timeframe</option>
-                                <option>Immediately</option>
-                                <option>Within 3 months</option>
-                                <option>Within 12 months</option>
-                                <option>Planning ahead</option>
-                              </select>
-                            </div>
-                          </div>
-
-                          <div className="grid gap-5 sm:grid-cols-2">
-                            <div>
-                              <label htmlFor="phone" className="label-field">Phone number</label>
-                              <input id="phone" name="phone" type="tel" autoComplete="tel" required className="input-field" />
-                            </div>
-                            <div>
-                              <label htmlFor="email" className="label-field">Email address</label>
-                              <input id="email" name="email" type="email" autoComplete="email" required className="input-field" />
-                            </div>
-                          </div>
-
-                          <button type="submit" className="btn-primary w-full">
-                            Request a Roof Walk
-                            <ArrowRight size={17} aria-hidden="true" />
-                          </button>
-
-                          <p className="flex items-start gap-2 text-[13px] leading-relaxed text-brand-grey">
-                            <Lock size={14} aria-hidden="true" className="mt-0.5 shrink-0" />
-                            Development preview: this form does not submit or store any data. The
-                            booking calendar will be connected when integration details are
-                            confirmed.
-                          </p>
-                        </form>
-                      )}
-                    </>
-                  )}
+                <div className="px-5 sm:px-8 lg:px-0">
+                  <h2 className="text-[26px] font-bold">Tell us about the building</h2>
+                  <p className="mt-3 text-[15px] leading-relaxed text-brand-grey">
+                    Complete our enquiry form to request a roof walk. Your details are sent
+                    through our GoHighLevel form.
+                  </p>
+                  <iframe
+                    src={ghl.enquiryFormUrl}
+                    title="Sydney Commercial Metal Roofing enquiry form"
+                    className="mt-6 block h-[950px] w-full border-0 sm:h-[850px]"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                  />
+                  <p className="mt-4 text-[14px] leading-relaxed text-brand-grey">
+                    Prefer to open the form separately?{' '}
+                    <a
+                      href={ghl.enquiryFormUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-bold text-brand-orange underline underline-offset-4"
+                    >
+                      Open the enquiry form
+                    </a>
+                  </p>
                 </div>
               </div>
             </div>

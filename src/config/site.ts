@@ -32,12 +32,12 @@ export const credentials = [
 ];
 
 /**
- * GoHighLevel integration placeholders.
- * Do not activate until genuine configuration details are supplied by the client.
+ * Approved GoHighLevel enquiry destination. Planner integration remains pending.
  */
 export const ghl = {
+  enquiryFormUrl: 'https://go.primelineroofing.com.au/widget/form/GYJA2vBzAXQyDAMHdgBJ',
   bookingCalendarUrl: null as string | null,
-  enquiryFormId: null as string | null,
+  enquiryFormId: 'GYJA2vBzAXQyDAMHdgBJ',
   leadMagnetFormId: null as string | null,
 };
 
