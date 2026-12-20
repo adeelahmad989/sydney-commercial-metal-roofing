@@ -1,5 +1,4 @@
-# Preview build: protected from indexing until production launch.
-# At production launch, replace with the production robots policy:
-# allow all, sitemap: https://sydneycommercialmetalroofing.com.au/sitemap.xml
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://sydneycommercialmetalroofing.com.au/sitemap.xml

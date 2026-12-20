@@ -1,6 +1,8 @@
 import type { FileRouteTypes } from '@/routeTree.gen';
 import { site } from '@/config/site';
 
+const SHARE_IMAGE = `${site.domain}/__l5e/assets-v1/14b42985-4359-4045-b91e-955707460973/sydney-roof-sharing.jpg`;
+
 /** Any in-app path that has a route file. */
 export type AppPath = FileRouteTypes['to'];
 
@@ -24,7 +26,7 @@ interface SeoProps {
 }
 
 /** Route head(): title, description, robots, canonical, share tags and JSON-LD. */
-export function seoHead({ title, description, path, robots = 'index, follow', image, jsonLd }: SeoProps) {
+export function seoHead({ title, description, path, robots = 'index, follow', jsonLd }: SeoProps) {
   const canonical = path === '/' ? site.domain + '/' : `${site.domain}${path}`;
   return {
     meta: [
@@ -39,12 +41,8 @@ export function seoHead({ title, description, path, robots = 'index, follow', im
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: title },
       { name: 'twitter:description', content: description },
-      ...(image?.startsWith('http')
-        ? [
-            { property: 'og:image', content: image },
-            { name: 'twitter:image', content: image },
-          ]
-        : []),
+      { property: 'og:image', content: SHARE_IMAGE },
+      { name: 'twitter:image', content: SHARE_IMAGE },
     ],
     links: [{ rel: 'canonical', href: canonical }],
     scripts: jsonLd

@@ -5,7 +5,7 @@ import { img } from '@/config/images';
 const data: ServicePageData = {
   path: "/strata-roofing",
   seoTitle: "Strata Roofing Sydney | Metal Roof Replacement for Strata",
-  description: "Metal roof replacement for strata buildings across Sydney. Written scopes for committees, capital works planning and weathertight staging for occupied buildings.",
+  description: "Metal roof replacement for Sydney strata buildings. Written scopes for committees, capital works planning and weathertight staging for occupied blocks.",
   eyebrow: "Strata Roofing",
   h1: "Strata Metal Roof Replacement",
   intro: "Strata roofs involve committees, managers, residents and budgets. We write the scope so it can be tabled, understood and approved, then stage the work around the people living below it.",

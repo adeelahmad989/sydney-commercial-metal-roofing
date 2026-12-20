@@ -504,7 +504,7 @@ export const Route = createFileRoute('/')({
   head: () =>
     seoHead({
       title: "Commercial Metal Roofing Sydney | Re-Roofs & New Roofs",
-      description: "Metal re-roofs for strata, retail, office and school buildings across Sydney. Written scopes, staged installation and licensed NSW contractors. Book a roof walk.",
+      description: "Metal re-roofs for strata, retail, office and school buildings in Sydney. Written scopes, staged work and licensed NSW contractors. Book a roof walk.",
       path: "/",
       image: `${site.domain}${sharingImage.url}`,
       jsonLd: [

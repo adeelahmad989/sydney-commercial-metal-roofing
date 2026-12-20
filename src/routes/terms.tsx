@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { seoHead, breadcrumbSchema } from '@/lib/seo';
+import { seoHead, roofContractorSchema, breadcrumbSchema } from '@/lib/seo';
 import { site } from '@/config/site';
 
 const crumb = [{ name: 'Home', to: '/' as const }, { name: 'Terms of Use', path: '/terms' }];
@@ -74,7 +74,7 @@ export const Route = createFileRoute('/terms')({
       title: "Terms of Use | Sydney Commercial Metal Roofing",
       description: "Terms of use for the Sydney Commercial Metal Roofing website: permitted use, no published pricing, intellectual property and governing law.",
       path: "/terms",
-      jsonLd: breadcrumbSchema(crumb),
+      jsonLd: [roofContractorSchema(), breadcrumbSchema(crumb)],
     }),
   component: Terms,
 });

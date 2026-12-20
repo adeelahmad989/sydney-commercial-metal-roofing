@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { seoHead, breadcrumbSchema } from '@/lib/seo';
+import { seoHead, roofContractorSchema, breadcrumbSchema } from '@/lib/seo';
 import { site } from '@/config/site';
 
 const crumb = [{ name: 'Home', to: '/' as const }, { name: 'Privacy Policy', path: '/privacy' }];
@@ -70,7 +70,7 @@ export const Route = createFileRoute('/privacy')({
       title: "Privacy Policy | Sydney Commercial Metal Roofing",
       description: "How Sydney Commercial Metal Roofing collects, uses and protects personal information submitted through this website, under the Australian Privacy Principles.",
       path: "/privacy",
-      jsonLd: breadcrumbSchema(crumb),
+      jsonLd: [roofContractorSchema(), breadcrumbSchema(crumb)],
     }),
   component: Privacy,
 });

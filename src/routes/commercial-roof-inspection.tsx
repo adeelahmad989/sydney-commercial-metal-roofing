@@ -5,7 +5,7 @@ import { img } from '@/config/images';
 const data: ServicePageData = {
   path: "/commercial-roof-inspection",
   seoTitle: "Commercial Roof Inspection Sydney | Condition Report",
-  description: "Commercial roof inspections and condition reports in Sydney. Photographic documentation and honest repair-versus-replacement assessment for owners and committees.",
+  description: "Commercial roof inspections and condition reports in Sydney. Photo documentation and honest repair-versus-replacement advice for owners and committees.",
   eyebrow: "Roof Inspections",
   h1: "Commercial Roof Inspections and Condition Reports",
   intro: "A roof walk gives you the facts before you commit money: what condition the roof is in, what failed, what it means, and whether repair or replacement is the right call.",

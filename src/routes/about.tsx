@@ -109,7 +109,7 @@ export const Route = createFileRoute('/about')({
   head: () =>
     seoHead({
       title: "About Us | Licensed NSW Commercial Roofing Contractor",
-      description: "Sydney Commercial Metal Roofing: a licensed NSW commercial roofing contractor for strata, retail, office and school buildings. Licence 490166C, $20m public liability.",
+      description: "Sydney Commercial Metal Roofing: licensed NSW commercial roofing contractor for strata, retail, office and school buildings. Licence 490166C, $20m cover.",
       path: "/about",
       jsonLd: [roofContractorSchema(), breadcrumbSchema(crumb)],
     }),

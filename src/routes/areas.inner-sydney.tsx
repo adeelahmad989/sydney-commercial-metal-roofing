@@ -144,8 +144,8 @@ function InnerSydney() {
 export const Route = createFileRoute('/areas/inner-sydney')({
   head: () =>
     seoHead({
-      title: "Commercial Roofing Inner Sydney | CBD Fringe & Inner West",
-      description: "Commercial metal roofing in Inner Sydney: CBD fringe, Surry Hills, Alexandria and the Inner West. Heritage-aware scoping for strata, retail and commercial roofs.",
+      title: "Commercial Roofing Inner Sydney | CBD and Inner West",
+      description: "Commercial metal roofing in Inner Sydney: CBD fringe, Surry Hills, Alexandria and Inner West. Heritage-aware scoping for strata, retail and offices.",
       path: "/areas/inner-sydney",
       image: img.innerSydney(1400),
       jsonLd: [roofContractorSchema(), breadcrumbSchema(crumb)],

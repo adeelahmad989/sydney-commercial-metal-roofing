@@ -126,7 +126,7 @@ export const Route = createFileRoute('/commercial-roof-cost')({
   head: () =>
     seoHead({
       title: "Commercial Metal Roof Cost Sydney | What Changes the Price",
-      description: "What changes the cost of a commercial metal roof in Sydney: area, pitch, profile, access, scaffold, staging and removal. No invented prices, just the real drivers.",
+      description: "What drives commercial metal roof cost in Sydney: area, pitch, profile, access, scaffold, staging and removal. No invented prices, just real cost drivers.",
       path: "/commercial-roof-cost",
       image: img.warehousesAerial(1400),
       jsonLd: [roofContractorSchema(), breadcrumbSchema(crumb)],

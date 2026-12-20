@@ -83,7 +83,7 @@ export const Route = createFileRoute('/faq')({
   head: () =>
     seoHead({
       title: "Commercial Metal Roofing FAQ | Strata, Retail & Schools",
-      description: "Answers on commercial metal roofing in Sydney: occupied buildings, profile choices, pricing, repairs and service areas. Straight answers from a licensed contractor.",
+      description: "Answers on commercial metal roofing in Sydney: occupied buildings, metal profiles, pricing drivers, repairs and service areas from a licensed contractor.",
       path: "/faq",
       image: img.rooftopPlant(1400),
       jsonLd: [
