@@ -145,7 +145,7 @@ function NorthShore() {
 export const Route = createFileRoute('/areas/north-shore')({
   head: () =>
     seoHead({
-      title: "Commercial Metal Roofing North Shore | Chatswood",
+      title: "Commercial & Strata Roofing North Shore | Chatswood",
       description: "Commercial and strata metal roofing on the North Shore: North Sydney, Chatswood, St Leonards and Hornsby. Staged re-roofs for occupied buildings.",
       path: "/areas/north-shore",
       image: img.northSydney(1400),
